@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Woujdoula — Le vrai goût du terroir 🔥</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="/woujdoula.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- FLOATING WA -->
+<a href="https://wa.me/22774303811?text=Bonjour%20!%20Je%20voudrais%20commander%20du%20Woujdoula%20🔥" class="wa-float" target="_blank" title="Commander sur WhatsApp">💬</a>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="closeMobile()">✕</button>
+  <a href="#hero" onclick="closeMobile()">Accueil</a>
+  <a href="#menu" onclick="closeMobile()">Menu</a>
+  <a href="#about" onclick="closeMobile()">À Propos</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Wouj<span>doula</span></div>
+  <ul class="nav-links">
+    <li><a href="#hero">Accueil</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#about">À Propos</a></li>
+    <li><a href="#contact" class="nav-cta">Commander</a></li>
+  </ul>
+  <div class="burger" onclick="openMobile()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🔥 Fait maison chaque jour</div>
+    <h1 class="hero-title">
+      Le vrai goût du
+      <span class="accent">Woujdoula</span>
+    </h1>
+    <p class="hero-sub">
+      Cuisine traditionnelle, préparée avec passion et les meilleurs ingrédients du terroir. Livré chaud, directement chez vous.
+    </p>
+    <div class="hero-actions">
+      <a href="https://wa.me/22774303811?text=Bonjour%20!%20Je%20voudrais%20commander%20du%20Woujdoula%20🔥" class="btn-primary" target="_blank">
+        🛒 Commander maintenant
+      </a>
+      <a href="#menu" class="btn-ghost">Voir le menu →</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Fait maison</div>
+      </div>
+      <div>
+        <div class="stat-num">⭐ 4.9</div>
+        <div class="stat-label">Satisfaction</div>
+      </div>
+      <div>
+        <div class="stat-num">20+</div>
+        <div class="stat-label">Clients heureux</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-plate">🍲</div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="section-header">
+    <div class="section-tag">🍽️ Notre carte</div>
+    <h2 class="section-title">Ce qui vous attend</h2>
+    <p class="section-desc">Des saveurs authentiques, généreuses et inoubliables</p>
+  </div>
+
+  <div class="menu-grid">
+    <!-- Plat vedette -->
+    <div class="menu-card">
+      <div class="menu-card-img">
+        🍲
+        <div class="menu-card-featured">⭐ Plat du jour</div>
+      </div>
+      <div class="menu-card-body">
+        <div class="menu-card-name">Woujdoula Complet</div>
+        <div class="menu-card-desc">Notre spécialité maison — riche, parfumé, servi avec sauce secrète.</div>
+        <div class="menu-card-footer">
+          <div class="menu-price">2 500 FCFA</div>
+          <a href="https://wa.me/22774303811?text=Bonjour%20!%20Je%20voudrais%20commander%20du%20Woujdoula%20🔥" class="menu-order-btn" target="_blank">Commander</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Woujdoula simple -->
+    <!--<div class="menu-card">
+      <div class="menu-card-img">🥘</div>
+      <div class="menu-card-body">
+        <div class="menu-card-name">Woujdoula Simple</div>
+        <div class="menu-card-desc">La version classique, pour les amateurs du goût pur et authentique. Idéal pour le déjeuner.</div>
+        <div class="menu-card-footer">
+          <div class="menu-price">300 FCFA</div>
+          <a href="https://wa.me/22774303811?text=Bonjour%20!%20Je%20voudrais%20commander%20du%20Woujdoula%20🔥" class="menu-order-btn" target="_blank">Commander</a>
+        </div>
+      </div>
+    </div>-->
+
+    <!-- À venir -->
+    <div class="menu-card" style="opacity:0.55; pointer-events:none;">
+      <div class="menu-card-img">
+        🍛
+        <div class="menu-card-featured" style="background:var(--muted);">Bientôt</div>
+      </div>
+      <div class="menu-card-body">
+        <div class="menu-card-name">Nouveau plat</div>
+        <div class="menu-card-desc">D'autres délices arrivent très bientôt. Restez connectés ! 🔥</div>
+        <div class="menu-card-footer">
+          <div class="menu-price">— FCFA</div>
+          <span class="menu-order-btn">Bientôt</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-visual">
+      <div class="about-emoji-box">👨‍🍳</div>
+      <div class="about-badge-float">
+        🏆 Cuisine traditionnelle<br>depuis 2025
+      </div>
+    </div>
+    <div class="about-text">
+      <div class="section-header">
+        <div class="section-tag">🌍 Notre histoire</div>
+        <h2 class="section-title">Un plat, une âme, une tradition</h2>
+      </div>
+      <p style="color:var(--muted); line-height:1.7; font-size:0.95rem; margin-bottom:1.5rem;">
+        Le Woujdoula est bien plus qu'un plat — c'est un héritage. Préparé chaque jour avec des ingrédients frais et locaux, il porte en lui le goût chaleureux de la cuisine d'ici.
+      </p>
+      <div class="about-values">
+        <div class="value-item">
+          <div class="value-icon">🌿</div>
+          <div>
+            <div class="value-name">Ingrédients frais</div>
+            <div class="value-desc">Sélectionnés chaque matin au marché local pour garantir qualité et saveur.</div>
+          </div>
+        </div>
+        <div class="value-item">
+          <div class="value-icon">🤲</div>
+          <div>
+            <div class="value-name">Fait maison</div>
+            <div class="value-desc">Aucun compromis sur la préparation — tout est cuisiné avec soin et amour.</div>
+          </div>
+        </div>
+        <div class="value-item">
+          <div class="value-icon">🔥</div>
+          <div>
+            <div class="value-name">Recette traditionnelle</div>
+            <div class="value-desc">Une recette transmise de génération en génération, fidèle à l'original.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header">
+    <div class="section-tag">📞 Nous trouver</div>
+    <h2 class="section-title">Commandez dès maintenant</h2>
+    <p class="section-desc">Disponible 7j/7 — On vous livre ou vous passez nous voir !</p>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-card">
+      <div class="contact-icon">📱</div>
+      <div>
+        <div class="contact-label">WhatsApp</div>
+        <div class="contact-value"><a href="https://wa.me/22774303811" target="_blank">+227 74 30 38 11</a></div>
+      </div>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon">📍</div>
+      <div>
+        <div class="contact-label">Localisation</div>
+        <div class="contact-value">Quartier Saguia, Niamey</div>
+      </div>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon">🕐</div>
+      <div>
+        <div class="contact-label">Horaires</div>
+        <div class="contact-value">Lun–Sam : 7h – 21h<br>Dim : 8h – 18h</div>
+      </div>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon">🛵</div>
+      <div>
+        <div class="contact-label">Livraison</div>
+        <div class="contact-value">Disponible dans le quartier</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="whatsapp-cta">
+    <a href="https://wa.me/22774303811?text=Bonjour%20!%20Je%20voudrais%20commander%20du%20Woujdoula%20🔥" class="btn-whatsapp" target="_blank">
+      💬 Commander sur WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Woujdoula 🔥</div>
+  <p class="footer-copy">© 2025 Woujdoula — Fait avec ❤️ et beaucoup d'épices</p>
+</footer>
+
+<script>
+  function openMobile() {
+    document.getElementById('mobileMenu').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMobile() {
+    document.getElementById('mobileMenu').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  // Intersection observer for fade-in animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.menu-card, .contact-card, .value-item').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity .5s ease, transform .5s ease';
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
