@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Woudjoula — Le vrai goût du terroir 🔥</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="/woujdoula.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- FLOATING WA -->
+<a href="https://wa.me/22791975560?text=Bonjour%20!%20Je%20voudrais%20commander%20du%20Woudjoula%20🔥" class="wa-float" target="_blank" title="Commander sur WhatsApp">💬</a>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="closeMobile()">✕</button>
+  <a href="#hero" onclick="closeMobile()">Accueil</a>
+  <a href="#menu" onclick="closeMobile()">Menu</a>
+  <a href="#temoignages" onclick="closeMobile()">Avis</a>
+  <a href="#galerie" onclick="closeMobile()">Galerie</a>
+  <a href="#livraison" onclick="closeMobile()">Livraison</a>
+  <a href="#about" onclick="closeMobile()">À Propos</a>
+  <a href="#faq" onclick="closeMobile()">FAQ</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Woud<span>joula</span></div>
+  <ul class="nav-links">
+    <li><a href="#hero">Accueil</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#temoignages">Avis</a></li>
+    <li><a href="#galerie">Galerie</a></li>
+    <li><a href="#livraison">Livraison</a></li>
+    <li><a href="#about">À Propos</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact" class="nav-cta">Commander</a></li>
+  </ul>
+  <div class="burger" onclick="openMobile()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🔥 Fait maison chaque jour</div>
+    <h1 class="hero-title">
+      Le vrai goût du
+      <span class="accent">Woudjoula</span>
+    </h1>
+    <p class="hero-sub">
+      Cuisine traditionnelle, préparée avec passion et les meilleurs ingrédients du terroir. Livré chaud, directement chez vous.
+    </p>
+    <div class="hero-actions">
+      <a href="https://wa.me/22791975560?text=Bonjour%20!%20Je%20voudrais%20commander%20du%20Woudjoula%20🔥" class="btn-primary" target="_blank">
+        🛒 Commander maintenant
+      </a>
+      <a href="#menu" class="btn-ghost">Voir le menu →</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Fait maison</div>
+      </div>
+      <div>
+        <div class="stat-num">⭐ 4.9</div>
+        <div class="stat-label">Satisfaction</div>
+      </div>
+      <div>
+        <div class="stat-num">20+</div>
+        <div class="stat-label">Clients heureux</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-plate">🍲</div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="section-header">
+    <div class="section-tag">🍽️ Notre carte</div>
+    <h2 class="section-title">Ce qui vous attend</h2>
+    <p class="section-desc">Des saveurs authentiques, généreuses et inoubliables</p>
+  </div>
+
+  <div class="menu-grid">
+    <!-- Plat vedette -->
+    <div class="menu-card">
+      <div class="menu-card-img">
+        <img src="/images.jpeg" alt="">
+        <div class="menu-card-featured">⭐ Plat du jour</div>
+      </div>
+      <div class="menu-card-body">
+        <div class="menu-card-name">Woudjoula Complet</div>
+        <div class="menu-card-desc">Notre spécialité maison — riche, parfumé, servi avec sauce secrète.</div>
+        <div class="menu-card-footer">
+          <div class="menu-price">2 500 FCFA</div>
+          <a href="https://wa.me/22791975560?text=Bonjour%20!%20Je%20voudrais%20commander%20du%20Woudjoula%20🔥" class="menu-order-btn" target="_blank">Commander</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Woudjoula simple -->
+    <!--<div class="menu-card">
+      <div class="menu-card-img">🥘</div>
+      <div class="menu-card-body">
+        <div class="menu-card-name">Woudjoula Simple</div>
+        <div class="menu-card-desc">La version classique, pour les amateurs du goût pur et authentique. Idéal pour le déjeuner.</div>
+        <div class="menu-card-footer">
+          <div class="menu-price">300 FCFA</div>
+          <a href="https://wa.me/22774303811?text=Bonjour%20!%20Je%20voudrais%20commander%20du%20Woudjoula%20🔥" class="menu-order-btn" target="_blank">Commander</a>
+        </div>
+      </div>
+    </div>-->
+
+    <!-- À venir -->
+    <div class="menu-card" style="opacity:0.55; pointer-events:none;">
+      <div class="menu-card-img">
+        🍛
+        <div class="menu-card-featured" style="background:var(--muted);">Bientôt</div>
+      </div>
+      <div class="menu-card-body">
+        <div class="menu-card-name">Nouveau plat</div>
+        <div class="menu-card-desc">D'autres délices arrivent très bientôt. Restez connectés ! 🔥</div>
+        <div class="menu-card-footer">
+          <div class="menu-price">— FCFA</div>
+          <span class="menu-order-btn">Bientôt</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TÉMOIGNAGES -->
+<section id="temoignages">
+  <div class="section-header">
+    <div class="section-tag">⭐ Avis clients</div>
+    <h2 class="section-title">Ce qu'ils en disent</h2>
+    <p class="section-desc">Des vrais retours de nos clients fidèles à Niamey</p>
+  </div>
+
+  <div class="temoignages-grid">
+    <div class="temoignage-card">
+      <div class="temoignage-stars">★★★★★</div>
+      <p class="temoignage-text">Le Woudjoula Complet est incroyable ! La sauce secrète... je n'ai jamais mangé quelque chose d'aussi savoureux ici à Niamey. Je commande 2 fois par semaine maintenant.</p>
+      <div class="temoignage-author">
+        <div class="temoignage-avatar">👩</div>
+        <div>
+          <div class="temoignage-name">Fatouma I.</div>
+          <div class="temoignage-meta">Quartier Plateau · Client fidèle</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="temoignage-card">
+      <div class="temoignage-stars">★★★★★</div>
+      <p class="temoignage-text">Livraison rapide, plat encore chaud à l'arrivée. Le goût est authentique, ça rappelle vraiment la cuisine traditionnelle. Bravo à toute l'équipe 🔥</p>
+      <div class="temoignage-author">
+        <div class="temoignage-avatar">👨</div>
+        <div>
+          <div class="temoignage-name">Ibrahim M.</div>
+          <div class="temoignage-meta">Quartier Yantala · Via WhatsApp</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="temoignage-card">
+      <div class="temoignage-stars">★★★★★</div>
+      <p class="temoignage-text">J'ai commandé pour un repas familial, tout le monde a adoré ! Le prix est honnête et la portion est généreuse. Je recommande vraiment Woudjoula.</p>
+      <div class="temoignage-author">
+        <div class="temoignage-avatar">👩</div>
+        <div>
+          <div class="temoignage-name">Aminata S.</div>
+          <div class="temoignage-meta">Quartier Marega · Cliente régulière</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section id="galerie">
+  <div class="section-header">
+    <div class="section-tag">📸 Galerie</div>
+    <h2 class="section-title">Ça donne envie, non ?</h2>
+    <p class="section-desc">La préparation, les ingrédients, le résultat — tout en images</p>
+  </div>
+
+  <div class="galerie-grid">
+    <!-- Grande image principale — remplacez /images.jpeg par vos vraies photos -->
+    <div class="galerie-item large">
+      <img src="/images.jpeg" alt="Woudjoula Complet" onerror="this.style.display='none';this.parentNode.innerHTML+='🍲'" />
+      <div class="galerie-overlay">
+        <span class="galerie-overlay-text">🍲 Woudjoula Complet</span>
+      </div>
+    </div>
+
+    <!-- Photo 2 -->
+    <div class="galerie-item">
+      <img src="https://images.pexels.com/photos/2284166/pexels-photo-2284166.jpeg?w=400" alt="">
+      <div class="galerie-overlay"><span class="galerie-overlay-text">Ingrédients frais</span></div>
+    </div>
+
+    <!-- Photo 3 -->
+    <div class="galerie-item">
+      <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?w=400" alt="">
+      <div class="galerie-overlay"><span class="galerie-overlay-text">Cuisson traditionnelle</span></div>
+    </div>
+
+    <!-- Photo 4 -->
+    <div class="galerie-item">
+      <img src="https://images.pexels.com/photos/3184183/pexels-photo-3184183.jpeg?w=400" alt="">
+      <div class="galerie-overlay"><span class="galerie-overlay-text">Préparation maison</span></div>
+    </div>
+
+    <!-- Photo 5 -->
+    <div class="galerie-item">
+      <img src="https://images.pexels.com/photos/4391470/pexels-photo-4391470.jpeg?w=400" alt="">
+      <div class="galerie-overlay"><span class="galerie-overlay-text">Livraison rapide</span></div>
+    </div>
+  </div>
+
+  <!-- Note : remplacez les emojis par vos vraies photos quand vous en avez -->
+  <!-- Exemple : <img src="/photo-preparation.jpg" alt="Préparation"> -->
+</section>
+
+<!-- ZONE DE LIVRAISON -->
+<section id="livraison">
+  <div class="section-header">
+    <div class="section-tag">🛵 Livraison</div>
+    <h2 class="section-title">On livre dans votre quartier</h2>
+    <p class="section-desc">Rapide, chaud, directement à votre porte</p>
+  </div>
+
+  <div class="livraison-inner">
+    <!-- Carte/Visuel -->
+    <div class="livraison-map">
+      <div class="livraison-map-icon">📍</div>
+      <div class="livraison-map-title">Basés à Marega, Niamey</div>
+      <div class="livraison-map-sub">Nous livrons partout à Niamey</div>
+      <a
+        href="https://wa.me/22791975560?text=Bonjour%20!%20Je%20veux%20v%C3%A9rifier%20si%20vous%20livrez%20dans%20mon%20quartier"
+        class="livraison-map-link"
+        target="_blank"
+      >
+        💬 Vérifier votre quartier
+      </a>
+    </div>
+
+    <!-- Liste des zones -->
+    <div class="livraison-zones">
+      <h3>🗺️ Quartiers desservis</h3>
+      <div class="zone-list">
+        <div class="zone-item">
+          <div class="zone-name"><div class="zone-dot green"></div> Quartier Marega</div>
+          <div class="zone-info">
+            <div class="zone-price">Gratuit</div>
+            <div class="zone-delay">~10 min</div>
+          </div>
+        </div>
+        <div class="zone-item">
+          <div class="zone-name"><div class="zone-dot"></div> Yantala</div>
+          <div class="zone-info">
+            <div class="zone-price">1 000 FCFA</div>
+            <div class="zone-delay">~20 min</div>
+          </div>
+        </div>
+        <div class="zone-item">
+          <div class="zone-name"><div class="zone-dot"></div> Plateau</div>
+          <div class="zone-info">
+            <div class="zone-price">1 000 FCFA</div>
+            <div class="zone-delay">~25 min</div>
+          </div>
+        </div>
+        <div class="zone-item">
+          <div class="zone-name"><div class="zone-dot"></div> Gamkalley</div>
+          <div class="zone-info">
+            <div class="zone-price">1 000 FCFA</div>
+            <div class="zone-delay">~20 min</div>
+          </div>
+        </div>
+        <div class="zone-item">
+          <div class="zone-name"><div class="zone-dot yellow"></div> Autres quartiers</div>
+          <div class="zone-info">
+            <div class="zone-price">Nous contacter</div>
+            <div class="zone-delay">Variable</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="livraison-note">
+        📞 Vous n'êtes pas sûr ? Envoyez-nous votre quartier sur WhatsApp — on vérifie et on vous répond immédiatement !
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-visual">
+      <div class="about-emoji-box">👨‍🍳</div>
+      <div class="about-badge-float">
+        🏆 Cuisine traditionnelle<br>depuis 2025
+      </div>
+    </div>
+    <div class="about-text">
+      <div class="section-header">
+        <div class="section-tag">🌍 Notre histoire</div>
+        <h2 class="section-title">Un plat, une âme, une tradition</h2>
+      </div>
+      <p style="color:var(--muted); line-height:1.7; font-size:0.95rem; margin-bottom:1.5rem;">
+        Le Woudjoula est bien plus qu'un plat — c'est un héritage. Préparé chaque jour avec des ingrédients frais et locaux, il porte en lui le goût chaleureux de la cuisine d'ici.
+      </p>
+      <div class="about-values">
+        <div class="value-item">
+          <div class="value-icon">🌿</div>
+          <div>
+            <div class="value-name">Ingrédients frais</div>
+            <div class="value-desc">Sélectionnés chaque matin au marché local pour garantir qualité et saveur.</div>
+          </div>
+        </div>
+        <div class="value-item">
+          <div class="value-icon">🤲</div>
+          <div>
+            <div class="value-name">Fait maison</div>
+            <div class="value-desc">Aucun compromis sur la préparation — tout est cuisiné avec soin et amour.</div>
+          </div>
+        </div>
+        <div class="value-item">
+          <div class="value-icon">🔥</div>
+          <div>
+            <div class="value-name">Recette traditionnelle</div>
+            <div class="value-desc">Une recette transmise de génération en génération, fidèle à l'original.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-header">
+    <div class="section-tag">❓ Questions fréquentes</div>
+    <h2 class="section-title">Tout ce qu'il faut savoir</h2>
+    <p class="section-desc">Des réponses claires pour commander sans hésitation</p>
+  </div>
+
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <span class="faq-question-text">Comment passer une commande ?</span>
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          C'est très simple ! Cliquez sur le bouton "Commander sur WhatsApp", envoyez-nous votre commande et votre adresse, et nous vous confirmons la livraison en quelques minutes. Pas besoin de compte, pas de formulaire compliqué. 💬
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <span class="faq-question-text">En combien de temps est-ce livré ?</span>
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          En général entre 15 et 30 minutes selon votre quartier. Marega et alentours : environ 10–15 min. Plateau, Yantala, Gamkalley : 20–30 min. Nous vous prévenons si c'est plus long.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <span class="faq-question-text">Puis-je personnaliser mon plat (épices, sans sauce...) ?</span>
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          Oui ! Précisez vos préférences dans votre message WhatsApp (plus épicé, sans tel ingrédient, portion supplémentaire…). On fait de notre mieux pour s'adapter. 🌶️
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <span class="faq-question-text">Comment payer ?</span>
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          Nous acceptons le paiement en espèces à la livraison, ainsi que par MyNITA ou AmanaTa sur ce numero 84742678. Précisez votre préférence lors de la commande.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <span class="faq-question-text">Livrez-vous le dimanche ?</span>
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          Oui, nous livrons le dimanche de 8h à 18h. Pour les autres jours, nous sommes disponibles de 7h à 21h. Profitez-en ! 🔥
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <span class="faq-question-text">Est-ce que je peux venir récupérer ma commande sur place ?</span>
+        <span class="faq-icon">+</span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          Absolument ! Passez nous voir à Quartier Marega, Niamey. Commandez à l'avance sur WhatsApp pour que votre plat soit prêt à votre arrivée. 📍
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header">
+    <div class="section-tag">📞 Nous trouver</div>
+    <h2 class="section-title">Commandez dès maintenant</h2>
+    <p class="section-desc">Disponible 7j/7 — On vous livre ou vous passez nous voir !</p>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-card">
+      <div class="contact-icon">📱</div>
+      <div>
+        <div class="contact-label">WhatsApp</div>
+        <div class="contact-value"><a href="https://wa.me/22791975560" target="_blank">+227 91 97 55 60</a></div>
+      </div>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon">📍</div>
+      <div>
+        <div class="contact-label">Localisation</div>
+        <div class="contact-value">Quartier Marega, Niamey</div>
+      </div>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon">🕐</div>
+      <div>
+        <div class="contact-label">Horaires</div>
+        <div class="contact-value">Lun–Sam : 7h – 21h<br>Dim : 8h – 18h</div>
+      </div>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon">🛵</div>
+      <div>
+        <div class="contact-label">Livraison</div>
+        <div class="contact-value">1000 f</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="whatsapp-cta">
+    <a href="https://wa.me/22791975560?text=Bonjour%20!%20Je%20voudrais%20commander%20du%20Woudjoula%20🔥" class="btn-whatsapp" target="_blank">
+      💬 Commander sur WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Woudjoula 🔥</div>
+  <p class="footer-copy">© 2025 Woudjoula — Fait avec ❤️ et beaucoup d'épices</p>
+</footer>
+
+<script>
+  function openMobile() {
+    document.getElementById('mobileMenu').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMobile() {
+    document.getElementById('mobileMenu').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  // Intersection observer for fade-in animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.menu-card, .contact-card, .value-item').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity .5s ease, transform .5s ease';
+    observer.observe(el);
+  });
+
+  /* --- FAQ Accordion --- */
+function toggleFaq(questionEl) {
+  const item = questionEl.parentElement;
+  const isOpen = item.classList.contains('open');
+
+  // Fermer tous les autres
+  document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+
+  // Ouvrir celui cliqué (si pas déjà ouvert)
+  if (!isOpen) item.classList.add('open');
+}
+
+/* --- Animer les nouvelles cartes (témoignages, zones) --- */
+document.querySelectorAll('.temoignage-card, .zone-item, .faq-item').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(20px)';
+  el.style.transition = 'opacity .5s ease, transform .5s ease';
+  observer.observe(el); // "observer" est déjà défini dans votre script original
+});
+</script>
+</body>
+</html>
